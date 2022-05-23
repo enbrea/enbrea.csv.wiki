@@ -4,21 +4,21 @@ The ENBREA CSV library provides classes for parsing CSV sources and buildung CSV
 
 + The [CsvReader](../blob/main/src/CsvReader.cs) class implements a low-level CSV reader which parses a CSV stream line by line and field by field.
 
-+ The [CsvTableReader](../blob/main/src/CsvTableReader.cs) class is implemented on top of the CsvReader class and interprets the first line of the CSV stream as header line. Field access is by index or by header name. This reader supports type conversion for field values.
++ The [CsvTableReader](../blob/main/src/CsvTableReader.cs) class is implemented on top of the CsvReader class and interprets the first line of the CSV stream as header line. Field access is by index or by header name. This reader supports type conversion for field values and mapping of POCO classes.
 
 + The [CsvLineParser](../blob/main/src/CsvLineParser.cs) class implements a low-level CSV parser which parses single CSV strings field by field.
 
-+ The [CsvLineTableReader](../blob/main/src/CsvLineTableReader.cs) class is implemented on top of the CsvLineParser class. Field access is by index or by header name. This reader supports type conversion for field values.
++ The [CsvLineTableParser](../blob/main/src/CsvLineTableParser.cs) class is implemented on top of the CsvLineParser class. Field access is by index or by header name. This class supports type conversion for field values.
 
 ## Writing to CSV outputs
 
 + The [CsvWriter](../blob/main/src/CsvWriter.cs) class implements a low-level CSV writer which writes to a CSV stream line by line and field by field.	
 
-+ The [CsvTableWriter](../blob/main/src/CsvTableWriter.cs) class is implemented on top of the CsvWriter class and interprets the first line of the CSV stream as header line. Field assignment is by index or by header name. This writer supports type conversion for field values.
++ The [CsvTableWriter](../blob/main/src/CsvTableWriter.cs) class is implemented on top of the CsvWriter class and interprets the first line of the CSV stream as header line. Field assignment is by index or by header name. This writer supports type conversion for field values and mapping of POCO classes.
 
 + The [CsvLineBuilder](../blob/main/src/CsvLineBuilder.cs) class implements a low-level CSV writer which builds single CSV strings field by field.	
 
-+ The [CsvLineTableWriter](../blob/main/src/CsvLineTableWriter.cs) class is implemented on top of the CsvLineBuilder class. Field assignment is by index or by header name. This writer supports type conversion for field values.
++ The [CsvLineTableBuilder](../blob/main/src/CsvLineTableBuilder.cs) class is implemented on top of the CsvLineBuilder class. Field assignment is by index or by header name. This class supports type conversion for field values.
 
 ## CSV directories
 
