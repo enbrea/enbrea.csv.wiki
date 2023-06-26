@@ -20,6 +20,6 @@ The ENBREA CSV library provides classes for parsing CSV sources and buildung CSV
 
 + The [CsvLineTableBuilder](../blob/main/src/CsvLineTableBuilder.cs) class is implemented on top of the CsvLineBuilder class. Field assignment is by index or by header name. This class supports type conversion for field values.
 
-## CSV directories
+## CSV dictionaries
 
 A CSV dictionary is a CSV file with 2 columns. Each record represents a key/value pair. The [CsvDictionary](../blob/main/src/CsvDictionary.cs) class implements a CSV dictionary that can be written to or read from a CSV file. Field access is by key name. This class supports type conversion for field values.
