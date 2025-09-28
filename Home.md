@@ -10,7 +10,7 @@ The ENBREA CSV library provides classes for parsing CSV sources and building CSV
 
 + The [CsvLineParser](../blob/main/src/CsvLineParser.cs) class implements a low-level CSV parser which parses single CSV strings field by field.
 
-+ The [CsvLineTableParser](../blob/main/src/CsvLineTableParser.cs) class is implemented on top of the CsvLineParser class. Field access is by index or by header name. This class supports type conversion for field values.
++ The [CsvTableLineParser](../blob/main/src/CsvTableLineParser.cs) class is implemented on top of the CsvLineParser class. Field access is by index or by header name. This class supports type conversion for field values.
 
 ## Writing to CSV outputs
 
@@ -20,7 +20,7 @@ The ENBREA CSV library provides classes for parsing CSV sources and building CSV
 
 + The [CsvLineBuilder](../blob/main/src/CsvLineBuilder.cs) class implements a low-level CSV writer which builds single CSV strings field by field.	
 
-+ The [CsvLineTableBuilder](../blob/main/src/CsvLineTableBuilder.cs) class is implemented on top of the CsvLineBuilder class. Field assignment is by index or by header name. This class supports type conversion for field values.
++ The [CsvTableLineBuilder](../blob/main/src/CsvTableLineBuilder.cs) class is implemented on top of the CsvLineBuilder class. Field assignment is by index or by header name. This class supports type conversion for field values.
 
 ## CSV dictionaries
 
